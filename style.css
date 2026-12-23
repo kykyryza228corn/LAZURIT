@@ -1,0 +1,382 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    color: #23465a;
+}
+
+/* Шапка */
+
+.header {
+    background: white;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px #00000010;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #176d91;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #59bde0;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #31596b;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #269bc5;
+}
+
+
+.hero {
+    background: linear-gradient(
+        120deg,
+        #e6f7fc,
+        #bce7f5
+    );
+
+    padding: 90px 8%;
+    min-height: 480px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.subtitle {
+    color: #278fb6;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #269bc5;
+}
+
+.hero-content p {
+    color: #587583;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.button {
+    display: inline-block;
+    background: #269bc5;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.button:hover {
+    background: #176d91;
+}
+
+.hero-image {
+    width: 350px;
+    height: 300px;
+    background: #d3eff8;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.room {
+    font-size: 130px;
+}
+
+
+.catalog {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.catalog h2,
+.about h2,
+.request h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+    color: #176d91;
+}
+
+.description {
+    color: #78909c;
+    margin-bottom: 30px;
+}
+
+#searchInput {
+    width: 100%;
+    max-width: 450px;
+    padding: 14px;
+    border: 1px solid #b9dce9;
+    border-radius: 7px;
+    font-size: 15px;
+    margin-bottom: 35px;
+    outline: none;
+}
+
+#searchInput:focus {
+    border-color: #269bc5;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.product {
+    background: white;
+    border: 1px solid #e1edf2;
+    border-radius: 10px;
+    padding: 20px;
+    transition: 0.3s;
+}
+
+.product:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px #00000012;
+}
+
+.product-image {
+    background: #e8f7fc;
+    height: 150px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 75px;
+    margin-bottom: 18px;
+}
+
+.product h3 {
+    margin-bottom: 10px;
+    color: #176d91;
+}
+
+.product p {
+    font-size: 13px;
+    color: #78909c;
+    margin-bottom: 12px;
+}
+
+.product strong {
+    display: block;
+    margin-bottom: 15px;
+    color: #23465a;
+}
+
+.product button {
+    background: #269bc5;
+    color: white;
+    border: none;
+    padding: 11px 22px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.product button:hover {
+    background: #176d91;
+}
+
+
+.about {
+    background: #eaf7fc;
+    padding: 80px 12%;
+    text-align: center;
+}
+
+.about p {
+    max-width: 700px;
+    margin: 20px auto 0;
+    line-height: 1.9;
+    color: #587583;
+}
+
+
+.request {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.request > p {
+    color: #78909c;
+    margin-bottom: 30px;
+}
+
+.request form {
+    max-width: 500px;
+    margin: auto;
+    background: #edf8fc;
+    padding: 30px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.request input,
+.request select,
+.request textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #c9e2ec;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    outline: none;
+}
+
+.request input:focus,
+.request select:focus,
+.request textarea:focus {
+    border-color: #269bc5;
+}
+
+.request textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.request button {
+    padding: 15px;
+    background: #269bc5;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.request button:hover {
+    background: #176d91;
+}
+
+#message {
+    color: #168052;
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+/* Подвал */
+
+footer {
+    background: #164e69;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+footer .logo {
+    color: white;
+    margin-bottom: 15px;
+}
+
+footer p {
+    margin-top: 12px;
+    font-size: 13px;
+    color: #d0eaf3;
+}
+
+/* Адаптация */
+
+    max-width : 900px {
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+}
+
+max-width : 600px {
+    .header {
+        flex-direction: column;
+        gap : 18px;
+    }
+
+    nav {
+        gap: 13px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 60px 20px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-image {
+        width: 230px;
+        height: 230px;
+    }
+
+    .room {
+        font-size: 95px;
+    }
+
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    .catalog {
+        padding: 55px 20px;
+    }
+
+    .about {
+        padding: 55px 20px;
+    }
+
+    .request form {
+        padding: 20px;
+    }
+}

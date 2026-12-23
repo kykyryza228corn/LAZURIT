@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЛАЗУРИТ — мебельный салон</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">LAZURIT<span>.</span></div>
+
+    <nav>
+        <a href="#home">Главная</a>
+        <a href="#catalog">Каталог</a>
+        <a href="#about">О нас</a>
+        <a href="#request">Заявка</a>
+    </nav>
+</header>
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="subtitle">МЕБЕЛЬНЫЙ САЛОН</p>
+        <h1>Создайте уют
+вместе с <span>ЛАЗУРИТ</span></h1>
+
+        <p>
+            Стильная и качественная мебель
+            для вашего дома.
+        </p>
+
+        <a href="#catalog" class="button">Смотреть каталог</a>
+    </div>
+
+    <div class="hero-image">
+        <div class="room">🏠</div>
+    </div>
+</section>
+<section class="catalog" id="catalog">
+
+    <h2>Наш каталог</h2>
+    <p class="description">
+        Выберите мебель для вашего интерьера
+    </p>
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Поиск товаров..."
+    >
+
+    <div class="products" id="products">
+
+        <div class="product" data-name="Диван Норд">
+            <div class="product-image">🛋️</div>
+            <h3>Диван «Норд»</h3>
+            <p>Удобный диван для гостиной</p>
+            <strong>58 900 ₽</strong>
+            <button onclick="selectProduct('Диван «Норд»')">
+                Выбрать
+            </button>
+        </div>
+
+        <div class="product" data-name="Кровать Элина">
+            <div class="product-image">🛏️</div>
+            <h3>Кровать «Элина»</h3>
+            <p>Комфортная кровать для спальни</p>
+            <strong>42 500 ₽</strong>
+            <button onclick="selectProduct('Кровать «Элина»')">
+                Выбрать
+            </button>
+        </div>
+
+        <div class="product" data-name="Шкаф Верона">
+            <div class="product-image">🚪</div>
+            <h3>Шкаф «Верона»</h3>
+            <p>Вместительный шкаф для одежды</p>
+            <strong>36 700 ₽</strong>
+            <button onclick="selectProduct('Шкаф «Верона»')">
+                Выбрать
+            </button>
+        </div>
+
+        <div class="product" data-name="Стол Ривьера">
+            <div class="product-image">🪑</div>
+            <h3>Стол «Ривьера»</h3>
+            <p>Стильный стол для кухни</p>
+            <strong>18 900 ₽</strong>
+            <button onclick="selectProduct('Стол «Ривьера»')">
+                Выбрать
+            </button>
+        </div>
+
+    </div>
+
+    <p id="noResults" hidden>
+        Товары не найдены.
+    </p>
+
+</section>
+<section class="about" id="about">
+
+    <h2>О нашем салоне</h2>
+
+    <p>
+        ЛАЗУРИТ — мебельный салон, предлагающий
+        современные решения для обустройства дома.
+        Мы помогаем подобрать удобную, красивую
+        и функциональную мебель для каждой комнаты.
+    </p>
+
+</section>
+<section class="request" id="request">
+
+    <h2>Оставить заявку</h2>
+
+    <p>
+        Заполните форму, и наш консультант
+        поможет вам с выбором мебели.
+    </p>
+
+    <form id="requestForm">
+
+        <input
+            type="text"
+            name="name"
+            placeholder="Ваше имя"
+            required
+        >
+
+        <input
+            type="tel"
+            name="phone"
+            placeholder="Ваш телефон"
+            required
+        >
+
+        <select name="product" id="productSelect" required>
+            <option value="" disabled selected>
+                Выберите товар
+            </option>
+
+            <option value="Диван «Норд»">
+                Диван «Норд»
+            </option>
+
+            <option value="Кровать «Элина»">
+                Кровать «Элина»
+            </option>
+
+            <option value="Шкаф «Верона»">
+                Шкаф «Верона»
+            </option><option value="Стол «Ривьера»">
+                Стол «Ривьера»
+            </option>
+
+            <option value="Другая мебель">
+                Другая мебель
+            </option>
+        </select>
+
+        <textarea
+            name="comment"
+            placeholder="Ваш комментарий"
+        ></textarea>
+
+        <button type="submit">
+            Отправить заявку
+        </button>
+
+        <p id="message"></p>
+
+    </form>
+
+</section>
+<footer>
+    <div class="logo">LAZURIT<span>.</span></div>
+
+    <p>Мебель, которая делает дом уютнее.</p>
+
+    <p>© 2026 Мебельный салон LAZURIT</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
